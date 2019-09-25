@@ -1,6 +1,6 @@
 # Database Schema
 
-# users
+# `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -16,7 +16,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-# prints
+# `prints`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
