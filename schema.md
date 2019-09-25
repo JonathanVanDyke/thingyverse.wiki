@@ -12,9 +12,9 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 # `prints`
 
@@ -28,3 +28,17 @@
 
 * author_id references `users`
 * index on `author_id`
+
+# `likes`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| print_id    | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* `user_id` references `users`
+* `print_id` references `prints`
+* index on `[:print_id, :user_id], unique: true`
