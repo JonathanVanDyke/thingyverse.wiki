@@ -1,6 +1,6 @@
 # Database Schema
 
-# `users`
+## `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -16,7 +16,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-# `prints`
+## `prints`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -29,7 +29,7 @@
 * author_id references `users`
 * index on `author_id`
 
-# `likes`
+## `likes`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
