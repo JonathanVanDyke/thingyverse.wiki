@@ -42,12 +42,14 @@
       11: {
         id: 11,
           username: "Jama",
-          author_id: [1, 3],        
+          author_id: [1, 3], 
+          collection_ids: [1, 2],      
       },
       25: {
         id: 25,
           username: "Maker_Mike",
           author_id: [2],
+          collection_ids: [1, 2], 
       }
     },
     Likes: {
@@ -62,23 +64,6 @@
       12: {
         user_id: 25,
         print_id: 3,
-      },
-    }
-    collectionsJoinsTable: {
-      10: {
-        follower_id: 11,
-        print_id: 1,
-        collection_id: 1,
-      },
-      11: {
-        follower_id: 25,
-        print_id: 2,
-        collection_id: 1,
-      },
-      12: {
-        follower_id: 25,
-        print_id: 3,
-        collection_id: 2,
       },
     }
   },
