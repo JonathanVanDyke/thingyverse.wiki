@@ -42,12 +42,12 @@
       11: {
         id: 11,
           username: "Jama",
-          authoredChirpIds: [1, 3],        
+          author_id: [1, 3],        
       },
       25: {
         id: 25,
           username: "Maker_Mike",
-          authoredChirpIds: [2],
+          author_id: [2],
       }
     },
     Likes: {
