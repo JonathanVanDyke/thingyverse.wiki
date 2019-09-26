@@ -18,13 +18,16 @@
 
 ## `collections`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| title       | string    | not null              |
-| cover_url   | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| cover_url   | string    | not null                       |
+| author_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* author_id references `users`
 
 ## `collections joins table`
 
