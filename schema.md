@@ -30,20 +30,28 @@
 
 * author_id references `users`
 
-## `collections joins table`
+## `collection prints joins table`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | collection_id | integer   | not null, indexed, foreign key |
 | print_id      | integer   | not null, indexed, foreign key |
-| follower_id   | integer   | not null, indexed, foreign key |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
 * follower_id references `users`
 * collection_id references `collections`
 * print_id references `prints`
+
+## `collection followers joins table`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| collection_id | integer   | not null, indexed, foreign key |
+| follower_id   | integer   | not null, indexed, foreign key |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
 ## `prints`
 
