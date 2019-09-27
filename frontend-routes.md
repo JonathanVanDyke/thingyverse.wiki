@@ -16,18 +16,18 @@
   * `SessionForm`
 * `/feed`
   * `ChirpIndex`
-*** `ChirpIndexItem`
+    - `ChirpIndexItem`
 * `/users/:userId`
   * `Profile Component`
   * `Collections Component`
-*** `Collections Index`
+    - `Collections Index`
   * `Prints`
-*** `Prints Index`
+    - `Prints Index`
   * `Likes`
-*** `Likes Index`
+    - `Likes Index`
 * `/prints/new`
-  * `PrintForm`
+    - `PrintForm`
 * `/prints/:print_id`
-  * `PrintShow`
+    - `PrintShow`
 * `/prints/:print_id/edit`
-  * `PrintForm`
+    - `PrintForm`
