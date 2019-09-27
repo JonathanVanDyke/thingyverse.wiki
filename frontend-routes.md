@@ -1,33 +1,33 @@
 # Frontend Routes
 
 ## Component Organization:
-* `App`
-** `Navbar`
-** (main component)
-** `Footer`
+* `App` 
+  * `Navbar`
+  * (main component)
+  * `Footer`
 
 ## Main Components defined in `App` 
 ####(Rendered between `NavBar` and `Footer`
 * `/`
-** `Splash`
+  * `Splash`
 * `/login`
-** `/SessionForm`
+  * `/SessionForm`
 * `/signup`
-** `SessionForm`
+  * `SessionForm`
 * `/feed`
-** `ChirpIndex`
+  * `ChirpIndex`
 *** `ChirpIndexItem`
 * `/users/:userId`
-** `Profile Component`
-** `Collections Component`
+  * `Profile Component`
+  * `Collections Component`
 *** `Collections Index`
-** `Prints`
+  * `Prints`
 *** `Prints Index`
-** `Likes`
+  * `Likes`
 *** `Likes Index`
 * `/prints/new`
-** `PrintForm`
+  * `PrintForm`
 * `/prints/:print_id`
-** `PrintShow`
+  * `PrintShow`
 * `/prints/:print_id/edit`
-** `PrintForm`
+  * `PrintForm`
