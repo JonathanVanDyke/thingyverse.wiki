@@ -9,16 +9,21 @@
 
 ## 3. Prints (10/04/2019, 2 days)
 * Logged in users can create prints
-* Users can view a list of prints
 * Logged in users can edit existing prints
+* Logged in users can delete prints
+* Users can view a print
+* Users can view their prints
 
 ## 4. Likes (10/06/2019)
 * Logged in users can 'like' prints
+* Logged in users can view list of liked prints
 * The like count is displayed for each print
 
 ## 5. Collections and Profile (10/07/2019, 1 day)
 * Users can create collections of prints
-* Users have a public profile of their own prints
+* Users can view collections of prints
+* Users can update collections of prints
+- [ ] Users can delete collections of prints
 
 ## 6. Search Users (10/08/2019, 1 day)
 * Users can search for other users through text to see that user's profile
