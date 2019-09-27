@@ -23,7 +23,7 @@
 * Users can create collections of prints
 * Users can view collections of prints
 * Users can update collections of prints
-- [ ] Users can delete collections of prints
+* Users can delete collections of prints
 
 ## 6. Search Users (10/08/2019, 1 day)
 * Users can search for other users through text to see that user's profile
