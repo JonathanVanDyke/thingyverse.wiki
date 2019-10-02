@@ -5,7 +5,7 @@
 ## 2. New account creation, login, and guest/demo login (10/02/2019, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't user certain features without logging in
+* Users can't use certain features without logging in
 
 ## 3. Prints (10/04/2019, 2 days)
 * Logged in users can create prints
